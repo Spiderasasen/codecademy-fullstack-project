@@ -1,3 +1,4 @@
+/*Body work*/
 body{
     background-image: url("assest/pattern.jpeg");
     background-size: cover;
@@ -5,4 +6,17 @@ body{
     background-repeat: no-repeat;
     color: #0c0c0c;
     overflow: hidden;
+}
+
+/*header work*/
+header{
+    text-align: center;
+    background-color: rgba(72, 72, 72, 0.81);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+header h1{
+    color: burlywood;
+    font-size: 40px;
 }
