@@ -1,0 +1,8 @@
+body{
+    background-image: url("assest/pattern.jpeg");
+    background-size: cover;
+    height: 100vh;
+    background-repeat: no-repeat;
+    color: #0c0c0c;
+    overflow: hidden;
+}
