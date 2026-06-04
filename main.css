@@ -2,10 +2,10 @@
 body{
     background-image: url("assest/pattern.jpeg");
     background-size: cover;
-    height: 100vh;
+    height: auto;
     background-repeat: no-repeat;
-    color: #0c0c0c;
-    overflow: hidden;
+    color: #ffffff;
+    overflow-x: hidden;
 }
 
 /*header work*/
@@ -28,10 +28,41 @@ header h1{
 }
 
 .item-card{
-    width: 300px;
-    height: 300px;
+    width: 600px;
+    height: 600px;
     border: 3px solid black;
     border-radius: 10px;
     background-color: rgba(72, 72, 72, 0.81);
     margin: 10px;
+}
+
+.item-card .item{
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-card .item img{
+    width: 70%;
+    height: 70%;
+    margin: 0 auto;
+}
+
+.item-card .item .item-title{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.item-card .item .discription{
+    max-width: 80%;
+    min-width: 50%;
+}
+
+.item-card .item .price{
+    font-size: 20px;
+    font-weight: bold;
 }
